@@ -1,0 +1,41 @@
+body {
+    background: linear-gradient(90deg, #0077b6 0%, #90e0ef 100%);
+}
+.circle-img {
+    width: 200px;     /* Set equal width */
+    height: 200px;    /* Set equal height */
+    object-fit: cover; /* Ensure image fits nicely */
+  }
+
+.team-box {
+    border: 1px solid white;
+    padding: 10px;
+}
+
+.form-box {
+    border: 2px solid white;
+    border-radius: 1rem;
+    padding: 10px;
+    box-shadow: 5px 10px 15px -5px rgba(231, 230, 230, 0.5);
+}
+
+.team-box:hover {
+    border: 3px solid white;
+    box-shadow: 5px 10px 15px -5px rgba(231, 230, 230, 0.5)
+}
+
+.team-img {
+    border: 3px solid #e0e0e0;
+    box-shadow: 5px 10px 15px -5px rgba(231, 230, 230, 0.5);
+}
+
+.navbar {
+    background: linear-gradient(90deg, #0077b6 0%, #90e0ef 100%);
+}
+
+.story-script-regular {
+    font-family: "Story Script", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
